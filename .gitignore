@@ -1,0 +1,7 @@
+# Build intermediates / toolchain / local signing (do not commit)
+/out/
+/toolchain/
+/signing/
+/dl/
+*.idsig
+*.log

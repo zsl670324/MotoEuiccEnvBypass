@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.motoeuicc.envbypass">
+
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="37" />
+
+    <!-- 仅用于环境自检时读取与 Moto 相同的国家码输入源 -->
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+
+    <!-- Shizuku server 识别 v13 客户端的硬性条件：必须请求此权限（签名级，不会真授予，
+         server 只检查 requestedPermissions 列表里有没有它） -->
+    <uses-permission android:name="moe.shizuku.manager.permission.API_V23" />
+
+    <!-- 包可见性：允许访问 Shizuku 管理器的 Provider（主动拉取 binder 通道） -->
+    <queries>
+        <package android:name="moe.shizuku.privileged.api" />
+    </queries>
+
+    <application
+        android:label="@string/app_name"
+        android:theme="@style/AppTheme"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:allowBackup="false">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <provider
+            android:name="rikka.shizuku.ShizukuProvider"
+            android:authorities="com.motoeuicc.envbypass.shizuku"
+            android:multiprocess="false"
+            android:enabled="true"
+            android:exported="true"
+            android:grantUriPermissions="true" />
+
+        <!-- Shizuku server 推送 binder 的前提：必须声明 api_version + client_version_code -->
+        <meta-data
+            android:name="moe.shizuku.client.V3_SUPPORT"
+            android:value="true" />
+        <meta-data
+            android:name="moe.shizuku.api_version"
+            android:value="13" />
+        <meta-data
+            android:name="moe.shizuku.client_version_code"
+            android:value="999" />
+    </application>
+</manifest>

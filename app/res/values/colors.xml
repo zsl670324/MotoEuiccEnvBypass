@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material 3 风格颜色令牌（浅色模式） -->
+    <color name="bg">#F5F6FA</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="card_stroke">#E8EAF2</color>
+    <color name="text_primary">#1A1D24</color>
+    <color name="text_secondary">#62697C</color>
+
+    <color name="accent">#2558E6</color>
+    <color name="accent_deep">#1638A8</color>
+    <color name="accent_soft">#1A2558E6</color>
+    <color name="tonal_bg">#162558E6</color>
+    <color name="input_bg">#F0F2F8</color>
+
+    <color name="ok">#177E3C</color>
+    <color name="err">#C0312B</color>
+    <color name="warn">#9A6200</color>
+    <color name="warn_soft">#2EF2C679</color>
+    <color name="info">#1565C0</color>
+
+    <color name="ok_soft">#1A2BAF5C</color>
+    <color name="err_soft">#1AE5484D</color>
+    <color name="dot_ok">#2BAF5C</color>
+    <color name="dot_err">#E5484D</color>
+</resources>

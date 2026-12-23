@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 滑杆式设置图标（lucide settings-2） -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path
+        android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M4,6H20"/>
+    <path
+        android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M4,12H20"/>
+    <path
+        android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M4,18H20"/>
+    <path
+        android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:pathData="M9,4.2 a1.8,1.8 0 1,0 0,3.6 a1.8,1.8 0 1,0 0,-3.6"/>
+    <path
+        android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:pathData="M15,10.2 a1.8,1.8 0 1,0 0,3.6 a1.8,1.8 0 1,0 0,-3.6"/>
+    <path
+        android:strokeColor="#FFFFFF" android:strokeWidth="2"
+        android:pathData="M8,16.2 a1.8,1.8 0 1,0 0,3.6 a1.8,1.8 0 1,0 0,-3.6"/>
+</vector>

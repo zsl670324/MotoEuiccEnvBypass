@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  启动图标前景层：定位标记 + 时钟指针。
+  概念：地区（定位针）与时区（时钟），对应应用的地区/时区环境配置能力。
+  白色填充，由 adaptive-icon 的背景层提供底色；同一资源兼作单色（themed）图标层。
+  安全区：adaptive icon 可见安全区为中心半径 33dp（108 视口），本图形最远点距中心 28dp。
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- 定位针外形，中心挖出时钟圆孔（evenOdd） -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M54,26 C43.4,26 34.8,34.6 34.8,45.2 C34.8,59.6 54,80 54,80 C54,80 73.2,59.6 73.2,45.2 C73.2,34.6 64.6,26 54,26 Z M44,46.5 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0 Z"/>
+    <!-- 时钟指针：竖直分针 + 水平时针 -->
+    <path
+        android:strokeColor="#FFFFFF" android:strokeWidth="3.4"
+        android:strokeLineCap="round" android:strokeLineJoin="round"
+        android:pathData="M54,41 L54,46.5 L58.8,46.5"/>
+</vector>
