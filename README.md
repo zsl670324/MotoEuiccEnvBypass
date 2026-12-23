@@ -4,6 +4,15 @@
 
 > **重要声明：本工具不执行任何 eSIM Profile 下载、删除、启用或禁用操作**，只读取与系统相同的判定输入源、预测地区门结果，并通过 Shizuku 调整飞行模式 / 时区 / Wi-Fi / 权限等系统环境。仅供个人合法合规研究与调试使用，请遵守当地法规与运营商条款。
 
+## 下载成品 APK
+
+- [Releases 页面](https://github.com/zsl670324/MotoEuiccEnvBypass/releases/tag/v1.7)
+- 主程序：[MotoEuiccEnvBypass.apk](https://github.com/zsl670324/MotoEuiccEnvBypass/releases/download/v1.7/MotoEuiccEnvBypass.apk)（包名 `com.motoeuicc.envbypass`，标签 `moto环境配置`，660,791 字节）
+  - SHA-256：`6F47A0EF6A98FE7C00D1955DB326A09E0940CDB0B27D82E3977F59913E58B12D`
+- 只读诊断版：[MotoEuiccDiagnostic.apk](https://github.com/zsl670324/MotoEuiccEnvBypass/releases/download/v1.7/MotoEuiccDiagnostic.apk)
+
+两个 APK 也直接保存在仓库根目录与 `diagnostic/` 下，可直接下载或克隆获取。
+
 ## 背景
 
 对 `EuiccMoto` 反编译后确认，其地区门（`x3/e.java`）的判定链大致为：
